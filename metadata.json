@@ -1,0 +1,6 @@
+{
+  "name": "StudyPulse AI",
+  "description": "Ekosistem pendamping belajar cerdas untuk pelajar dengan Active Recall, Socratic AI Tutor, Ruang Fokus Pomodoro, dan Analitik Belajar.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
